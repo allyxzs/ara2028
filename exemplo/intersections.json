@@ -1,0 +1,40 @@
+{
+  "intersections": [
+    {
+      "name": "Av. Central x Rua 1",
+      "distance_m": 0,
+      "speed_kmh": 40,
+      "cycle_s": 90,
+      "green_ns_s": 30,
+      "ns_flow": 1150,
+      "ew_flow": 620
+    },
+    {
+      "name": "Av. Central x Rua 4",
+      "distance_m": 420,
+      "speed_kmh": 40,
+      "cycle_s": 90,
+      "green_ns_s": 45,
+      "ns_flow": 980,
+      "ew_flow": 540
+    },
+    {
+      "name": "Av. Central x Rua 7",
+      "distance_m": 860,
+      "speed_kmh": 36,
+      "cycle_s": 80,
+      "green_ns_s": 25,
+      "ns_flow": 1050,
+      "ew_flow": 600
+    },
+    {
+      "name": "Av. Central x Rua 10",
+      "distance_m": 1300,
+      "speed_kmh": 40,
+      "cycle_s": 100,
+      "green_ns_s": 60,
+      "ns_flow": 1320,
+      "ew_flow": 410
+    }
+  ]
+}
